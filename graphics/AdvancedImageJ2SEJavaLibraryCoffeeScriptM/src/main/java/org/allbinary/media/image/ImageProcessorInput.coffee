@@ -1,0 +1,54 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageProcessorInput extends Object
+# jfield ImageProcessorInput bufferedImageArray files
+ImageProcessorInput__sinit = 0
+ImageProcessorInput__clinit = ->
+    if (ImageProcessorInput__sinit != 0) then return 0
+    ImageProcessorInput__sinit = 1
+    Object__clinit()
+    return 0
+    0
+ImageProcessorInput__initFields = (this_v) ->
+    return 0
+    0
+ImageProcessorInput__init_2 = (this_v, p_files, p_bufferedImageArray) ->
+    l_files = p_files
+    l_bufferedImageArray = p_bufferedImageArray
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    ImageProcessorInput__initFields(this_v)
+    ImageProcessorInput__uset_bufferedImageArray(this_v, l_bufferedImageArray)
+    ImageProcessorInput__uset_files(this_v, l_files)
+    return 0
+    0
+ImageProcessorInput__new_2 = (p_files, p_bufferedImageArray) ->
+    ImageProcessorInput__clinit()
+    this_v = jnew(jcid_ImageProcessorInput, jsize_ImageProcessorInput)
+    ImageProcessorInput__init_2(this_v, p_files, p_bufferedImageArray)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+ImageProcessorInput__m_getBufferedImageArray_0 = (this_v) ->
+    return ImageProcessorInput__uget_bufferedImageArray(this_v)
+    return 0
+    0
+ImageProcessorInput__m_getFiles_0 = (this_v) ->
+    return ImageProcessorInput__uget_files(this_v)
+    return 0
+    0
+

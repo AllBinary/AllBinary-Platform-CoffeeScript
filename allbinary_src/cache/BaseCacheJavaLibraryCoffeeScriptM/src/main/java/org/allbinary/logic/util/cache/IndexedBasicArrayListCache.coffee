@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass IndexedBasicArrayListCache extends BaseBasicArrayListCache implements CacheInterface
+# jfield IndexedBasicArrayListCache commonStrings size index
+IndexedBasicArrayListCache__sinit = 0
+IndexedBasicArrayListCache__clinit = ->
+    if (IndexedBasicArrayListCache__sinit != 0) then return 0
+    IndexedBasicArrayListCache__sinit = 1
+    BaseBasicArrayListCache__clinit()
+    return 0
+    0
+IndexedBasicArrayListCache__initFields = (this_v) ->
+    IndexedBasicArrayListCache__uset_commonStrings(this_v, CommonStrings__s_getInstance_0())
+    if (jexc != 0) then return 0
+    IndexedBasicArrayListCache__uset_size(this_v, 0)
+    if (jexc != 0) then return 0
+    IndexedBasicArrayListCache__uset_index(this_v, 0)
+    if (jexc != 0) then return 0
+    return 0
+    0
+IndexedBasicArrayListCache__s_createCache_1__pI = (p_size) ->
+    IndexedBasicArrayListCache__clinit()
+    l_size = p_size
+    l_indexedBasicArrayListCache = IndexedBasicArrayListCache__new_0()
+    if (jexc != 0) then return 0
+    jm_init_1__hI(l_indexedBasicArrayListCache, l_size)
+    if (jexc != 0) then return 0
+    return l_indexedBasicArrayListCache
+    return 0
+    0
+IndexedBasicArrayListCache__init_0 = (this_v) ->
+    BaseBasicArrayListCache__init_0(this_v)
+    if (jexc != 0) then return 0
+    IndexedBasicArrayListCache__initFields(this_v)
+    return 0
+    0
+IndexedBasicArrayListCache__new_0 = ->
+    IndexedBasicArrayListCache__clinit()
+    this_v = jnew(jcid_IndexedBasicArrayListCache, jsize_IndexedBasicArrayListCache)
+    IndexedBasicArrayListCache__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+IndexedBasicArrayListCache__m_init_1__pI = (this_v, p_size) ->
+    l_size = p_size
+    if ((if (IndexedBasicArrayListCache__uget_size(this_v) < l_size) then 1 else 0) != 0)
+        jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(this_v), l_size)
+        if (jexc != 0) then return 0
+        l_index = ji((l_size - 1))
+        jfirst_N67157 = 1
+        loop
+            if (!(jfirst_N67157 != 0)) then l_index = ji((l_index - 1))
+            jfirst_N67157 = 0
+            if (!((if (l_index >= IndexedBasicArrayListCache__uget_size(this_v)) then 1 else 0) != 0)) then break
+            jm_addDefault_0(this_v)
+            if (jexc != 0) then break
+        if (jexc != 0) then return 0
+        IndexedBasicArrayListCache__uset_size(this_v, l_size)
+    return 0
+    0
+IndexedBasicArrayListCache__m_getAt_1__pI = (this_v, p_index) ->
+    l_index = p_index
+    return jr_aget(jgetf_objectArray(IndexedBasicArrayListCache__uget_list(this_v)), l_index)
+    return 0
+    0
+IndexedBasicArrayListCache__m_addDefault_0 = (this_v) ->
+    return 0
+    0
+IndexedBasicArrayListCache__m_addObject_1__pO = (this_v, p_anyType) ->
+    l_anyType = p_anyType
+    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this_v), l_anyType)
+    if (jexc != 0) then return 0
+    return 0
+    0
+IndexedBasicArrayListCache__m_add_1__pO = (this_v, p_cacheableInterface) ->
+    l_cacheableInterface = p_cacheableInterface
+    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this_v), l_cacheableInterface)
+    if (jexc != 0) then return 0
+    return 0
+    0
+IndexedBasicArrayListCache__m_addArray_1__pA = (this_v, p_cacheableInterfaces) ->
+    l_cacheableInterfaces = p_cacheableInterfaces
+    jthrow(Exception__new_1(jr_str(jr_lit("jls_59649f3bb15f1af2"))))
+    if (jexc != 0) then return 0
+    return 0
+    0
+IndexedBasicArrayListCache__m_clear_0 = (this_v) ->
+    IndexedBasicArrayListCache__uset_index(this_v, 0)
+    return 0
+    0
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_59649f3bb15f1af2"] = [78, 111, 32, 73, 109, 112, 108, 101]
+

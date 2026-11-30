@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMCoffeeScript</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMCoffeeScript</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryCoffeeScriptM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryCoffeeScriptM</module>
+        <!--
+        <module>../../../../working_thirdpartycoffeescript/security/BouncyCastleDESJavaLibraryCoffeeScriptM</module>
+        <module>../../../../working_thirdpartycoffeescript/communication/XmlRpc/XmlRpcJavaLibraryCoffeeScriptM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryCoffeeScriptM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryCoffeeScriptM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryCoffeeScriptM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryCoffeeScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryCoffeeScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryCoffeeScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryCoffeeScriptM</module>
+
+        <module>../../DebugJavaLibraryCoffeeScriptM</module>             
+        <module>../../ResourceLibraryCoffeeScriptM</module>
+        <module>../../ResourceJ2MEJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../AndroidResourceLibraryCoffeeScriptM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryCoffeeScriptM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryCoffeeScriptM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryCoffeeScriptM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryCoffeeScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryCoffeeScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryCoffeeScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryCoffeeScriptM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryCoffeeScriptM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/GameInputLibraryCoffeeScriptM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryCoffeeScriptM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryCoffeeScriptM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryCoffeeScriptM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryCoffeeScriptM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryCoffeeScriptM</module>   
+        <module>../../games/GameConfigurationJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/GameIntermissionLibraryCoffeeScriptM</module>
+
+        <module>../../GroupLibraryCoffeeScriptM</module>
+
+        <module>../../input/NoSensorJavaLibraryCoffeeScriptM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryCoffeeScriptM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryCoffeeScriptM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryCoffeeScriptM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryCoffeeScriptM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryCoffeeScriptM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryCoffeeScriptM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryCoffeeScriptM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryCoffeeScriptM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryCoffeeScriptM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryCoffeeScriptM</module>
+        <module>../../input/MotionGestureJavaLibraryCoffeeScriptM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/GameInputPersistanceLibraryCoffeeScriptM</module>
+        <module>../../games/GameInputNoPersistanceLibraryCoffeeScriptM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryCoffeeScriptM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryCoffeeScriptM</module>
+        <module>../../input/NoGyroSensorJavaLibraryCoffeeScriptM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryCoffeeScriptM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryCoffeeScriptM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryCoffeeScriptM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryCoffeeScriptM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryCoffeeScriptM</module>
+        <module>../../media/sound/SoundJ2MELibraryCoffeeScriptM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryCoffeeScriptM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryCoffeeScriptM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryCoffeeScriptM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryCoffeeScriptM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryCoffeeScriptM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryCoffeeScriptM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryCoffeeScriptM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryCoffeeScriptM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryCoffeeScriptM</module>
+        <module>../../games/GameResourceJavaLibraryCoffeeScriptM</module>
+        <module>../../games/GameSoundsJavaLibraryCoffeeScriptM</module>
+
+        <module>../../input/TouchInputLibraryCoffeeScriptP</module>
+
+        <module>../../media/MediaDataCoffeeScriptM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryCoffeeScriptM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryCoffeeScriptM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryCoffeeScriptM</module>
+
+        <module>../../FullScreenNoneJavaLibraryCoffeeScriptM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryCoffeeScriptM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryCoffeeScriptM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryCoffeeScriptM</module>
+
+        <module>../../lib/TrigJ2MELibraryCoffeeScriptM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryCoffeeScriptM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryCoffeeScriptM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryCoffeeScriptM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryCoffeeScriptM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryCoffeeScriptM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryCoffeeScriptM</module>
+
+        <module>../GameNotificationJavaLibraryCoffeeScriptM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryCoffeeScriptM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryCoffeeScriptM</module>
+        <module>../SWTJavaLibraryCoffeeScriptM</module>
+        <module>../GameJ2MELibraryCoffeeScriptM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOCoffeeScriptM</module>
+        -->
+    
+    </modules>
+
+</project>
+

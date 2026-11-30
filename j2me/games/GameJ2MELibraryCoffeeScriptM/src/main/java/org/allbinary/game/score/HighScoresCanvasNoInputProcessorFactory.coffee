@@ -1,0 +1,45 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass HighScoresCanvasNoInputProcessorFactory extends Object implements HighScoresCanvasInputProcessorFactoryInterface
+HighScoresCanvasNoInputProcessorFactory__sinit = 0
+HighScoresCanvasNoInputProcessorFactory__clinit = ->
+    if (HighScoresCanvasNoInputProcessorFactory__sinit != 0) then return 0
+    HighScoresCanvasNoInputProcessorFactory__sinit = 1
+    Object__clinit()
+    return 0
+    0
+HighScoresCanvasNoInputProcessorFactory__initFields = (this_v) ->
+    return 0
+    0
+HighScoresCanvasNoInputProcessorFactory__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    return HighScoresCanvasNoInputProcessorFactory__initFields(this_v)
+    0
+HighScoresCanvasNoInputProcessorFactory__new_0 = ->
+    HighScoresCanvasNoInputProcessorFactory__clinit()
+    this_v = jnew(jcid_HighScoresCanvasNoInputProcessorFactory, jsize_HighScoresCanvasNoInputProcessorFactory)
+    HighScoresCanvasNoInputProcessorFactory__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO = (this_v, p_highScoresCanvas) ->
+    l_highScoresCanvas = p_highScoresCanvas
+    return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas)
+    return 0
+    0
+

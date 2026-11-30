@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.font
+# jclass FontDebugFactory extends Object
+FontDebugFactory__sinit = 0
+FontDebugFactory__sv_instance = 0
+FontDebugFactory__sget_instance = ->
+    FontDebugFactory__clinit()
+    return FontDebugFactory__sv_instance
+    0
+FontDebugFactory__sset_instance = (v) ->
+    FontDebugFactory__clinit()
+    FontDebugFactory__sv_instance = v
+    return v
+    0
+FontDebugFactory__clinit = ->
+    if (FontDebugFactory__sinit != 0) then return 0
+    FontDebugFactory__sinit = 1
+    Object__clinit()
+    FontDebugFactory__sv_instance = FontDebugFactory__new_0()
+    return 0
+    0
+FontDebugFactory__initFields = (this_v) ->
+    return 0
+    0
+FontDebugFactory__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    return FontDebugFactory__initFields(this_v)
+    0
+FontDebugFactory__new_0 = ->
+    FontDebugFactory__clinit()
+    this_v = jnew(jcid_FontDebugFactory, jsize_FontDebugFactory)
+    FontDebugFactory__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+FontDebugFactory__s_getInstance_0 = ->
+    FontDebugFactory__clinit()
+    return FontDebugFactory__sget_instance()
+    return 0
+    0
+FontDebugFactory__m_setFont_2__pOO = (this_v, p_font, p_graphics) ->
+    l_font = p_font
+    l_graphics = p_graphics
+    jm_setFont_1__hO(l_graphics, l_font)
+    if (jexc != 0) then return 0
+    return 0
+    0
+

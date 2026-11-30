@@ -1,0 +1,57 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.queue
+# jclass EmailQueueFactory extends Object
+EmailQueueFactory__sinit = 0
+EmailQueueFactory__sv_emailQueueInterface = 0
+EmailQueueFactory__sget_emailQueueInterface = ->
+    EmailQueueFactory__clinit()
+    return EmailQueueFactory__sv_emailQueueInterface
+    0
+EmailQueueFactory__sset_emailQueueInterface = (v) ->
+    EmailQueueFactory__clinit()
+    EmailQueueFactory__sv_emailQueueInterface = v
+    return v
+    0
+EmailQueueFactory__clinit = ->
+    if (EmailQueueFactory__sinit != 0) then return 0
+    EmailQueueFactory__sinit = 1
+    Object__clinit()
+    EmailQueueFactory__sv_emailQueueInterface = BasicEmailQueue__s_getInstance_0()
+    return 0
+    0
+EmailQueueFactory__initFields = (this_v) ->
+    return 0
+    0
+EmailQueueFactory__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    EmailQueueFactory__initFields(this_v)
+    return 0
+    0
+EmailQueueFactory__new_0 = ->
+    EmailQueueFactory__clinit()
+    this_v = jnew(jcid_EmailQueueFactory, jsize_EmailQueueFactory)
+    EmailQueueFactory__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+EmailQueueFactory__s_getInstance_0 = ->
+    EmailQueueFactory__clinit()
+    return EmailQueueFactory__sget_emailQueueInterface()
+    return 0
+    0
+

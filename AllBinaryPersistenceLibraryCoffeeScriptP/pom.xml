@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPCoffeeScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPCoffeeScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryCoffeeScriptM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryCoffeeScriptM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryCoffeeScriptM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryCoffeeScriptM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryCoffeeScriptM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryCoffeeScriptM</module>-->
+        <module>../j2me/PCResourceLibraryCoffeeScriptM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryCoffeeScriptM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryCoffeeScriptM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryCoffeeScriptM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryCoffeeScriptM</module>
+        -->
+    </modules>
+
+</project>
+

@@ -1,0 +1,66 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass AlwaysActionScriptConditionData extends Object
+AlwaysActionScriptConditionData__sinit = 0
+AlwaysActionScriptConditionData__sv_NAME = 0
+AlwaysActionScriptConditionData__sget_NAME = ->
+    AlwaysActionScriptConditionData__clinit()
+    return AlwaysActionScriptConditionData__sv_NAME
+    0
+AlwaysActionScriptConditionData__sset_NAME = (v) ->
+    AlwaysActionScriptConditionData__clinit()
+    AlwaysActionScriptConditionData__sv_NAME = v
+    return v
+    0
+AlwaysActionScriptConditionData__sv_IS_ON = 0
+AlwaysActionScriptConditionData__sget_IS_ON = ->
+    AlwaysActionScriptConditionData__clinit()
+    return AlwaysActionScriptConditionData__sv_IS_ON
+    0
+AlwaysActionScriptConditionData__sset_IS_ON = (v) ->
+    AlwaysActionScriptConditionData__clinit()
+    AlwaysActionScriptConditionData__sv_IS_ON = v
+    return v
+    0
+AlwaysActionScriptConditionData__clinit = ->
+    if (AlwaysActionScriptConditionData__sinit != 0) then return 0
+    AlwaysActionScriptConditionData__sinit = 1
+    Object__clinit()
+    AlwaysActionScriptConditionData__sv_NAME = jr_str(jr_lit("jls_eb366f9bc28f3372"))
+    AlwaysActionScriptConditionData__sv_IS_ON = jr_str(jr_lit("jls_a4c15c228a0d8738"))
+    return 0
+    0
+AlwaysActionScriptConditionData__initFields = (this_v) ->
+    return 0
+    0
+AlwaysActionScriptConditionData__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    AlwaysActionScriptConditionData__initFields(this_v)
+    return 0
+    0
+AlwaysActionScriptConditionData__new_0 = ->
+    AlwaysActionScriptConditionData__clinit()
+    this_v = jnew(jcid_AlwaysActionScriptConditionData, jsize_AlwaysActionScriptConditionData)
+    AlwaysActionScriptConditionData__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_eb366f9bc28f3372"] = [65, 76, 87, 65, 89, 83, 95, 65, 67, 84, 73, 79, 78, 95, 67, 79, 78, 68, 73, 84, 73, 79, 78, 95, 78, 65, 77, 69]
+jlsc["jls_a4c15c228a0d8738"] = [65, 76, 87, 65, 89, 83, 95, 65, 67, 84, 73, 79, 78, 95, 67, 79, 78, 68, 73, 84, 73, 79, 78, 95, 73, 83, 95, 79, 78]
+

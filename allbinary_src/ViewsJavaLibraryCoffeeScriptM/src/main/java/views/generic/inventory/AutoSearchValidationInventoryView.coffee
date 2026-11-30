@@ -1,0 +1,59 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.inventory
+# jclass AutoSearchValidationInventoryView extends InventorySearch
+AutoSearchValidationInventoryView__sinit = 0
+AutoSearchValidationInventoryView__clinit = ->
+    if (AutoSearchValidationInventoryView__sinit != 0) then return 0
+    AutoSearchValidationInventoryView__sinit = 1
+    InventorySearch__clinit()
+    return 0
+    0
+AutoSearchValidationInventoryView__initFields = (this_v) ->
+    return 0
+    0
+AutoSearchValidationInventoryView__init_1 = (this_v, p_searchRequest) ->
+    l_searchRequest = p_searchRequest
+    InventorySearch__init_1(this_v, l_searchRequest)
+    if (jexc != 0) then return 0
+    AutoSearchValidationInventoryView__initFields(this_v)
+    return 0
+    0
+AutoSearchValidationInventoryView__new_1 = (p_searchRequest) ->
+    AutoSearchValidationInventoryView__clinit()
+    this_v = jnew(jcid_AutoSearchValidationInventoryView, jsize_AutoSearchValidationInventoryView)
+    AutoSearchValidationInventoryView__init_1(this_v, p_searchRequest)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+AutoSearchValidationInventoryView__m_isValid_0 = (this_v) ->
+    return 1
+    return 0
+    0
+AutoSearchValidationInventoryView__m_toValidationInfoDoc_0 = (this_v) ->
+    return 0
+    return 0
+    0
+AutoSearchValidationInventoryView__m_toValidationInfoNode_1__pO = (this_v, p_document) ->
+    l_document = p_document
+    return 0
+    return 0
+    0
+AutoSearchValidationInventoryView__m_validationInfo_0 = (this_v) ->
+    return 0
+    return 0
+    0
+

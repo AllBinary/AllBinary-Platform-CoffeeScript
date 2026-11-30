@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.resource
+# jclass ResourceLoadingLevelFactory extends Object
+# jfield ResourceLoadingLevelFactory LOAD_EARLY LOAD_TOUCH LOAD_GAME LEVEL MAX_LEVEL LOAD_ALL RESOURCE_LOADING_LEVEL_ARRAY
+ResourceLoadingLevelFactory__sinit = 0
+ResourceLoadingLevelFactory__sv_instance = 0
+ResourceLoadingLevelFactory__sget_instance = ->
+    ResourceLoadingLevelFactory__clinit()
+    return ResourceLoadingLevelFactory__sv_instance
+    0
+ResourceLoadingLevelFactory__sset_instance = (v) ->
+    ResourceLoadingLevelFactory__clinit()
+    ResourceLoadingLevelFactory__sv_instance = v
+    return v
+    0
+ResourceLoadingLevelFactory__clinit = ->
+    if (ResourceLoadingLevelFactory__sinit != 0) then return 0
+    ResourceLoadingLevelFactory__sinit = 1
+    Object__clinit()
+    ResourceLoadingLevelFactory__sv_instance = ResourceLoadingLevelFactory__new_0()
+    return 0
+    0
+ResourceLoadingLevelFactory__initFields = (this_v) ->
+    ResourceLoadingLevelFactory__uset_LOAD_EARLY(this_v, ResourceLoadingLevel__new_2(jr_str(jr_lit("jls_ccbf4ec740fc4df8")), Integer__sget_MAX_VALUE()))
+    if (jexc != 0) then return 0
+    ResourceLoadingLevelFactory__uset_LOAD_TOUCH(this_v, ResourceLoadingLevel__new_2(jr_str(jr_lit("jls_ba970c1b06c7b7cc")), ji((Integer__sget_MAX_VALUE() - 1))))
+    if (jexc != 0) then return 0
+    ResourceLoadingLevelFactory__uset_LOAD_GAME(this_v, ResourceLoadingLevel__new_2(jr_str(jr_lit("jls_9581069e571f2eb1")), ji((Integer__sget_MAX_VALUE() - 2))))
+    if (jexc != 0) then return 0
+    ResourceLoadingLevelFactory__uset_LEVEL(this_v, ResourceLoadingLevel__new_2(jr_str(jr_lit("jls_4744d174badb9d9e")), ji((Integer__sget_MAX_VALUE() - 99))))
+    if (jexc != 0) then return 0
+    ResourceLoadingLevelFactory__uset_MAX_LEVEL(this_v, ResourceLoadingLevel__new_2(jr_str(jr_lit("jls_87baa64b94ef3a10")), ji((Integer__sget_MAX_VALUE() - 100))))
+    if (jexc != 0) then return 0
+    ResourceLoadingLevelFactory__uset_LOAD_ALL(this_v, ResourceLoadingLevel__new_2(jr_str(jr_lit("jls_f79ae13fb6127ed6")), ((0 - 1))))
+    if (jexc != 0) then return 0
+    ResourceLoadingLevelFactory__uset_RESOURCE_LOADING_LEVEL_ARRAY(this_v, jr_arrayOfL([ResourceLoadingLevelFactory__uget_LOAD_ALL(this_v), ResourceLoadingLevelFactory__uget_MAX_LEVEL(this_v), ResourceLoadingLevelFactory__uget_LEVEL(this_v), ResourceLoadingLevelFactory__uget_LOAD_GAME(this_v), ResourceLoadingLevelFactory__uget_LOAD_TOUCH(this_v), ResourceLoadingLevelFactory__uget_LOAD_EARLY(this_v)]))
+    if (jexc != 0) then return 0
+    return 0
+    0
+ResourceLoadingLevelFactory__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    return ResourceLoadingLevelFactory__initFields(this_v)
+    0
+ResourceLoadingLevelFactory__new_0 = ->
+    ResourceLoadingLevelFactory__clinit()
+    this_v = jnew(jcid_ResourceLoadingLevelFactory, jsize_ResourceLoadingLevelFactory)
+    ResourceLoadingLevelFactory__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+ResourceLoadingLevelFactory__s_getInstance_0 = ->
+    ResourceLoadingLevelFactory__clinit()
+    return ResourceLoadingLevelFactory__sget_instance()
+    return 0
+    0
+ResourceLoadingLevelFactory__m_getLevelString_1__pI = (this_v, p_level) ->
+    l_level = p_level
+    l_index = 0
+    jfirst_N66737 = 1
+    loop
+        if (!(jfirst_N66737 != 0)) then l_index = ji((l_index + 1))
+        jfirst_N66737 = 0
+        if (!((if (l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v))) then 1 else 0) != 0)) then break
+        if ((if (l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v), l_index))) then 1 else 0) != 0) then return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this_v), l_index))
+    if (jexc != 0) then return 0
+    return jr_strOfLong(l_level)
+    return 0
+    0
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_ccbf4ec740fc4df8"] = [76, 111, 97, 100, 32, 69, 97, 114, 108, 121]
+jlsc["jls_ba970c1b06c7b7cc"] = [76, 111, 97, 100, 32, 84, 111, 117, 99, 104]
+jlsc["jls_9581069e571f2eb1"] = [76, 111, 97, 100, 32, 71, 97, 109, 101]
+jlsc["jls_4744d174badb9d9e"] = [76, 101, 118, 101, 108]
+jlsc["jls_87baa64b94ef3a10"] = [77, 97, 120, 32, 76, 101, 118, 101, 108]
+jlsc["jls_f79ae13fb6127ed6"] = [76, 111, 97, 100, 32, 65, 108, 108]
+

@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.time
+# jclass TimeData extends Object
+# jfield TimeData NAME START END
+TimeData__sinit = 0
+TimeData__sv_instance = 0
+TimeData__sget_instance = ->
+    TimeData__clinit()
+    return TimeData__sv_instance
+    0
+TimeData__sset_instance = (v) ->
+    TimeData__clinit()
+    TimeData__sv_instance = v
+    return v
+    0
+TimeData__clinit = ->
+    if (TimeData__sinit != 0) then return 0
+    TimeData__sinit = 1
+    Object__clinit()
+    TimeData__sv_instance = TimeData__new_0()
+    return 0
+    0
+TimeData__initFields = (this_v) ->
+    TimeData__uset_NAME(this_v, jr_str(jr_lit("jls_ecaa1ce4686e0441")))
+    if (jexc != 0) then return 0
+    TimeData__uset_START(this_v, jr_str(jr_lit("jls_4f5e39311cc484fc")))
+    if (jexc != 0) then return 0
+    TimeData__uset_END(this_v, jr_str(jr_lit("jls_5af1c3192f18b633")))
+    if (jexc != 0) then return 0
+    return 0
+    0
+TimeData__s_getInstance_0 = ->
+    TimeData__clinit()
+    return TimeData__sget_instance()
+    return 0
+    0
+TimeData__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    TimeData__initFields(this_v)
+    return 0
+    0
+TimeData__new_0 = ->
+    TimeData__clinit()
+    this_v = jnew(jcid_TimeData, jsize_TimeData)
+    TimeData__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_ecaa1ce4686e0441"] = [84, 73, 77, 69, 95, 78, 65, 77, 69]
+jlsc["jls_4f5e39311cc484fc"] = [84, 73, 77, 69, 95, 83, 84, 65, 82, 84]
+jlsc["jls_5af1c3192f18b633"] = [84, 73, 77, 69, 95, 69, 78, 68]
+

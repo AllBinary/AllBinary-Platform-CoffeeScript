@@ -1,0 +1,166 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.opengles
+# jclass GLUtil extends Object
+# jfield GLUtil BYTES_PER_FLOAT NULL_FLOAT_BUFFER
+GLUtil__sinit = 0
+GLUtil__sv_instance = 0
+GLUtil__sget_instance = ->
+    GLUtil__clinit()
+    return GLUtil__sv_instance
+    0
+GLUtil__sset_instance = (v) ->
+    GLUtil__clinit()
+    GLUtil__sv_instance = v
+    return v
+    0
+GLUtil__clinit = ->
+    if (GLUtil__sinit != 0) then return 0
+    GLUtil__sinit = 1
+    Object__clinit()
+    GLUtil__sv_instance = GLUtil__new_0()
+    return 0
+    0
+GLUtil__initFields = (this_v) ->
+    GLUtil__uset_BYTES_PER_FLOAT(this_v, 4)
+    if (jexc != 0) then return 0
+    GLUtil__uset_NULL_FLOAT_BUFFER(this_v, jm_asFloatBuffer_0(ByteBuffer__s_allocateDirect_1__hI(0)))
+    if (jexc != 0) then return 0
+    return 0
+    0
+GLUtil__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    return GLUtil__initFields(this_v)
+    0
+GLUtil__new_0 = ->
+    GLUtil__clinit()
+    this_v = jnew(jcid_GLUtil, jsize_GLUtil)
+    GLUtil__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+GLUtil__s_getInstance_0 = ->
+    GLUtil__clinit()
+    return GLUtil__sget_instance()
+    return 0
+    0
+GLUtil__m_makeFloatBuffer3_3__pDDD = (this_v, p_p_a, p_p_b, p_p_c) ->
+    l_p_a = p_p_a
+    l_p_b = p_p_b
+    l_p_c = p_p_c
+    l_b = ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(3, GLUtil__uget_BYTES_PER_FLOAT(this_v))))
+    if (jexc != 0) then return 0
+    jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0())
+    if (jexc != 0) then return 0
+    l_buffer = jm_asFloatBuffer_0(l_b)
+    if (jexc != 0) then return 0
+    jm_put_1__hD(l_buffer, l_p_a)
+    if (jexc != 0) then return 0
+    jm_put_1__hD(l_buffer, l_p_b)
+    if (jexc != 0) then return 0
+    jm_put_1__hD(l_buffer, l_p_c)
+    if (jexc != 0) then return 0
+    jm_position_2__hOI(this_v, l_buffer, 0)
+    if (jexc != 0) then return 0
+    return l_buffer
+    return 0
+    0
+GLUtil__m_makeFloatBuffer4_4__pDDDD = (this_v, p_p_a, p_p_b, p_p_c, p_p_d) ->
+    l_p_a = p_p_a
+    l_p_b = p_p_b
+    l_p_c = p_p_c
+    l_p_d = p_p_d
+    l_b = ByteBuffer__s_allocateDirect_1__hI(ji(jr_imul(4, GLUtil__uget_BYTES_PER_FLOAT(this_v))))
+    if (jexc != 0) then return 0
+    jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0())
+    if (jexc != 0) then return 0
+    l_buffer = jm_asFloatBuffer_0(l_b)
+    if (jexc != 0) then return 0
+    jm_put_1__hD(l_buffer, l_p_a)
+    if (jexc != 0) then return 0
+    jm_put_1__hD(l_buffer, l_p_b)
+    if (jexc != 0) then return 0
+    jm_put_1__hD(l_buffer, l_p_c)
+    if (jexc != 0) then return 0
+    jm_put_1__hD(l_buffer, l_p_d)
+    if (jexc != 0) then return 0
+    jm_position_2__hOI(this_v, l_buffer, 0)
+    if (jexc != 0) then return 0
+    return l_buffer
+    return 0
+    0
+GLUtil__m_makeFloatBuffer_1__pO = (this_v, p_byteBuffer) ->
+    l_byteBuffer = p_byteBuffer
+    l_b = ByteBuffer__s_allocateDirect_1__hU(ji(jr_imul(jm_limit_0(l_byteBuffer), GLUtil__uget_BYTES_PER_FLOAT(this_v))))
+    if (jexc != 0) then return 0
+    jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0())
+    if (jexc != 0) then return 0
+    l_buffer = jm_asFloatBuffer_0(l_b)
+    if (jexc != 0) then return 0
+    l_unsigned = 0
+    l_v = 0
+    while (jm_hasRemaining_0(l_byteBuffer) != 0)
+        l_unsigned = (jr_and((ji(jm_get_0(l_byteBuffer))), 255))
+        if (jexc != 0) then break
+        l_v = jr_f32(((jr_f32(l_unsigned)) / 255.0))
+        jm_put_1__hD(l_buffer, l_v)
+        if (jexc != 0) then break
+    if (jexc != 0) then return 0
+    jm_position_2__hOI(this_v, l_buffer, 0)
+    if (jexc != 0) then return 0
+    return l_buffer
+    return 0
+    0
+GLUtil__m_position_2__pOI = (this_v, p_buffer, p_newPosition) ->
+    l_buffer = p_buffer
+    l_newPosition = p_newPosition
+    return jm_position_1__hI(l_buffer, l_newPosition)
+    return 0
+    0
+GLUtil__m_rotateUVs_4__pADDD = (this_v, p_uvs, p_angleDegrees, p_pivotU, p_pivotV) ->
+    l_uvs = p_uvs
+    l_angleDegrees = p_angleDegrees
+    l_pivotU = p_pivotU
+    l_pivotV = p_pivotV
+    l_angleRad = Math__s_toRadians_1(l_angleDegrees)
+    if (jexc != 0) then return 0
+    l_cosA = Math__s_cos_1(l_angleRad)
+    if (jexc != 0) then return 0
+    l_sinA = Math__s_sin_1(l_angleRad)
+    if (jexc != 0) then return 0
+    l_i = 0
+    jfirst_N67646 = 1
+    loop
+        if (!(jfirst_N67646 != 0)) then l_i = ji((l_i + 2))
+        jfirst_N67646 = 0
+        if (!((if (l_i < jr_alen(l_uvs)) then 1 else 0) != 0)) then break
+        l_u = jr_aget(l_uvs, l_i)
+        if (jexc != 0) then break
+        l_v = jr_aget(l_uvs, ji((l_i + 1)))
+        if (jexc != 0) then break
+        l_du = jr_f32((l_u - l_pivotU))
+        l_dv = jr_f32((l_v - l_pivotV))
+        l_ru = jr_f32((jr_f32((((l_du * l_cosA) - (l_dv * l_sinA)))) + l_pivotU))
+        l_rv = jr_f32((jr_f32((((l_du * l_sinA) + (l_dv * l_cosA)))) + l_pivotV))
+        jr_aset(l_uvs, l_i, l_ru)
+        if (jexc != 0) then break
+        jr_aset(l_uvs, ji((l_i + 1)), l_rv)
+        if (jexc != 0) then break
+    if (jexc != 0) then return 0
+    return 0
+    0
+

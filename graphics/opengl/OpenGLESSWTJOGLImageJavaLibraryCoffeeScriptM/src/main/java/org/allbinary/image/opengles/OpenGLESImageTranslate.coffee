@@ -1,0 +1,70 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESImageTranslate extends Object
+OpenGLESImageTranslate__sinit = 0
+OpenGLESImageTranslate__sv_instance = 0
+OpenGLESImageTranslate__sget_instance = ->
+    OpenGLESImageTranslate__clinit()
+    return OpenGLESImageTranslate__sv_instance
+    0
+OpenGLESImageTranslate__sset_instance = (v) ->
+    OpenGLESImageTranslate__clinit()
+    OpenGLESImageTranslate__sv_instance = v
+    return v
+    0
+OpenGLESImageTranslate__clinit = ->
+    if (OpenGLESImageTranslate__sinit != 0) then return 0
+    OpenGLESImageTranslate__sinit = 1
+    Object__clinit()
+    OpenGLESImageTranslate__sv_instance = OpenGLESImageTranslate__new_0()
+    return 0
+    0
+OpenGLESImageTranslate__initFields = (this_v) ->
+    return 0
+    0
+OpenGLESImageTranslate__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    return OpenGLESImageTranslate__initFields(this_v)
+    0
+OpenGLESImageTranslate__new_0 = ->
+    OpenGLESImageTranslate__clinit()
+    this_v = jnew(jcid_OpenGLESImageTranslate, jsize_OpenGLESImageTranslate)
+    OpenGLESImageTranslate__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+OpenGLESImageTranslate__s_getInstance_0 = ->
+    OpenGLESImageTranslate__clinit()
+    return OpenGLESImageTranslate__sget_instance()
+    return 0
+    0
+OpenGLESImageTranslate__m_translate_4__pOODD = (this_v, p_gl, p_openGLESImage, p_x, p_y) ->
+    l_gl = p_gl
+    l_openGLESImage = p_openGLESImage
+    l_x = p_x
+    l_y = p_y
+    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y)
+    if (jexc != 0) then return 0
+    return 0
+    0
+OpenGLESImageTranslate__m_translate2_2__pOO = (this_v, p_gl, p_openGLESImage) ->
+    l_gl = p_gl
+    l_openGLESImage = p_openGLESImage
+    return 0
+    0
+

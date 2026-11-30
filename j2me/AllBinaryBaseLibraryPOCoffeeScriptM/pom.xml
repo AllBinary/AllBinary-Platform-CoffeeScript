@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMCoffeeScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMCoffeeScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryCoffeeScriptM</module>
+        <module>../TempBaseJavaLibraryCoffeeScriptM</module>
+        
+        <module>../../allbinary_src/LogCoffeeScriptM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcCoffeeScriptM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryCoffeeScriptM</module>
+
+        <module>../ExceptionHTMLJavaLibraryCoffeeScriptM</module>
+        <module>../J2MEExceptionLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryCoffeeScriptM</module>
+        <module>../J2MEUtilJavaLibraryCoffeeScriptM</module>
+        <module>../J2MEColorJavaLibraryCoffeeScriptM</module>
+        <module>../EventJ2MELibraryCoffeeScriptM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryCoffeeScriptM</module>-->
+        <module>../logging/LoggingNoneCoffeeScriptM</module>
+        <module>../logging/LoggingJ2MEAllCoffeeScriptM</module>
+        <module>../logging/LoggingJ2MEExceptionCoffeeScriptM</module>
+        <!--<module>../logging/LoggingAndroidAllCoffeeScriptM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionCoffeeScriptM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryCoffeeScriptM</module>
+        
+        <module>../lib/BaseMathLibraryCoffeeScriptM</module>
+        <module>../lib/BasicMathLibraryCoffeeScriptM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryCoffeeScriptM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryCoffeeScriptM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryCoffeeScriptM</module>
+        <module>../time/TimeJavaLibraryCoffeeScriptM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryCoffeeScriptM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryCoffeeScriptM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryCoffeeScriptM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryCoffeeScriptM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOCoffeeScriptM</module>
+
+        <module>../lib/TrigBaseLibraryCoffeeScriptM</module>
+
+    </modules>
+
+</project>
+

@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers
+# jclass StoreTagWorkFlowHelperFactory extends Object implements TagHelperFactoryInterface
+StoreTagWorkFlowHelperFactory__sinit = 0
+StoreTagWorkFlowHelperFactory__sv_CLASSNAME = 0
+StoreTagWorkFlowHelperFactory__sget_CLASSNAME = ->
+    StoreTagWorkFlowHelperFactory__clinit()
+    return StoreTagWorkFlowHelperFactory__sv_CLASSNAME
+    0
+StoreTagWorkFlowHelperFactory__sset_CLASSNAME = (v) ->
+    StoreTagWorkFlowHelperFactory__clinit()
+    StoreTagWorkFlowHelperFactory__sv_CLASSNAME = v
+    return v
+    0
+StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = 0
+StoreTagWorkFlowHelperFactory__sget_FACTORYNAME = ->
+    StoreTagWorkFlowHelperFactory__clinit()
+    return StoreTagWorkFlowHelperFactory__sv_FACTORYNAME
+    0
+StoreTagWorkFlowHelperFactory__sset_FACTORYNAME = (v) ->
+    StoreTagWorkFlowHelperFactory__clinit()
+    StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = v
+    return v
+    0
+StoreTagWorkFlowHelperFactory__clinit = ->
+    if (StoreTagWorkFlowHelperFactory__sinit != 0) then return 0
+    StoreTagWorkFlowHelperFactory__sinit = 1
+    Object__clinit()
+    StoreTagWorkFlowHelperFactory__sv_CLASSNAME = jr_str(jr_lit("jls_7eae6018518ce876"))
+    StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("jls_7f1bf2d9572a6d1a"))
+    return 0
+    0
+StoreTagWorkFlowHelperFactory__initFields = (this_v) ->
+    return 0
+    0
+StoreTagWorkFlowHelperFactory__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    StoreTagWorkFlowHelperFactory__initFields(this_v)
+    return 0
+    0
+StoreTagWorkFlowHelperFactory__new_0 = ->
+    StoreTagWorkFlowHelperFactory__clinit()
+    this_v = jnew(jcid_StoreTagWorkFlowHelperFactory, jsize_StoreTagWorkFlowHelperFactory)
+    StoreTagWorkFlowHelperFactory__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO = (this_v, p_propertiesHashMap, p_pageContext) ->
+    l_propertiesHashMap = p_propertiesHashMap
+    l_pageContext = p_pageContext
+    return HelperFactory__s_getInstance_4__hSSOO(StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this_v), StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this_v), l_propertiesHashMap, l_pageContext)
+    return 0
+    0
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_7eae6018518ce876"] = [116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 83, 116, 111, 114, 101, 84, 97, 103, 87, 111, 114, 107, 70, 108, 111, 119, 72, 101, 108, 112, 101, 114]
+jlsc["jls_7f1bf2d9572a6d1a"] = [116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 83, 116, 111, 114, 101, 84, 97, 103, 87, 111, 114, 107, 70, 108, 111, 119, 72, 101, 108, 112, 101, 114, 70, 97, 99, 116, 111, 114, 121]
+

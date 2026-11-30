@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers
+# jclass OrderHistoryHelperFactory extends Object
+OrderHistoryHelperFactory__sinit = 0
+OrderHistoryHelperFactory__sv_CLASSNAME = 0
+OrderHistoryHelperFactory__sget_CLASSNAME = ->
+    OrderHistoryHelperFactory__clinit()
+    return OrderHistoryHelperFactory__sv_CLASSNAME
+    0
+OrderHistoryHelperFactory__sset_CLASSNAME = (v) ->
+    OrderHistoryHelperFactory__clinit()
+    OrderHistoryHelperFactory__sv_CLASSNAME = v
+    return v
+    0
+OrderHistoryHelperFactory__sv_FACTORYNAME = 0
+OrderHistoryHelperFactory__sget_FACTORYNAME = ->
+    OrderHistoryHelperFactory__clinit()
+    return OrderHistoryHelperFactory__sv_FACTORYNAME
+    0
+OrderHistoryHelperFactory__sset_FACTORYNAME = (v) ->
+    OrderHistoryHelperFactory__clinit()
+    OrderHistoryHelperFactory__sv_FACTORYNAME = v
+    return v
+    0
+OrderHistoryHelperFactory__clinit = ->
+    if (OrderHistoryHelperFactory__sinit != 0) then return 0
+    OrderHistoryHelperFactory__sinit = 1
+    Object__clinit()
+    OrderHistoryHelperFactory__sv_CLASSNAME = jr_str(jr_lit("jls_61cf5c5867590015"))
+    OrderHistoryHelperFactory__sv_FACTORYNAME = jr_str(jr_lit("jls_c44ffab06a2389b0"))
+    return 0
+    0
+OrderHistoryHelperFactory__initFields = (this_v) ->
+    return 0
+    0
+OrderHistoryHelperFactory__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    OrderHistoryHelperFactory__initFields(this_v)
+    return 0
+    0
+OrderHistoryHelperFactory__new_0 = ->
+    OrderHistoryHelperFactory__clinit()
+    this_v = jnew(jcid_OrderHistoryHelperFactory, jsize_OrderHistoryHelperFactory)
+    OrderHistoryHelperFactory__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+OrderHistoryHelperFactory__s_getInstance_2__pOO = (p_hashMap, p_pageContext) ->
+    OrderHistoryHelperFactory__clinit()
+    l_hashMap = p_hashMap
+    l_pageContext = p_pageContext
+    return HelperFactory__s_getInstance_4__hSSOO(OrderHistoryHelperFactory__uget_FACTORYNAME(0), OrderHistoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext)
+    return 0
+    0
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_61cf5c5867590015"] = [116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 79, 114, 100, 101, 114, 72, 105, 115, 116, 111, 114, 121, 72, 101, 108, 112, 101, 114]
+jlsc["jls_c44ffab06a2389b0"] = [116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 79, 114, 100, 101, 114, 72, 105, 115, 116, 111, 114, 121, 72, 101, 108, 112, 101, 114, 70, 97, 99, 116, 111, 114, 121]
+

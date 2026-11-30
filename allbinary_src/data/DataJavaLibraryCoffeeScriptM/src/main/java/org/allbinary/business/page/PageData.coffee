@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.page
+# jclass PageData extends Object
+# jfield PageData NAME
+PageData__sinit = 0
+PageData__sv_instance = 0
+PageData__sget_instance = ->
+    PageData__clinit()
+    return PageData__sv_instance
+    0
+PageData__sset_instance = (v) ->
+    PageData__clinit()
+    PageData__sv_instance = v
+    return v
+    0
+PageData__clinit = ->
+    if (PageData__sinit != 0) then return 0
+    PageData__sinit = 1
+    Object__clinit()
+    PageData__sv_instance = PageData__new_0()
+    return 0
+    0
+PageData__initFields = (this_v) ->
+    PageData__uset_NAME(this_v, jr_str(jr_lit("jls_d0c219b36941e386")))
+    if (jexc != 0) then return 0
+    return 0
+    0
+PageData__s_getInstance_0 = ->
+    PageData__clinit()
+    return PageData__sget_instance()
+    return 0
+    0
+PageData__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    PageData__initFields(this_v)
+    return 0
+    0
+PageData__new_0 = ->
+    PageData__clinit()
+    this_v = jnew(jcid_PageData, jsize_PageData)
+    PageData__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_d0c219b36941e386"] = [80, 65, 71, 69, 95, 78, 65, 77, 69]
+

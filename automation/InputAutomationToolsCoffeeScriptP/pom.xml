@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsCoffeeScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsCoffeeScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryCoffeeScriptM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryCoffeeScriptM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryCoffeeScriptM</module>
+
+        <module>../../graphics/ColorJavaLibraryCoffeeScriptM</module>
+        <module>../../graphics/ImageJavaLibraryCoffeeScriptM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryCoffeeScriptM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryCoffeeScriptM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryCoffeeScriptM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryCoffeeScriptM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryCoffeeScriptM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryCoffeeScriptM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryCoffeeScriptM</module>
+        <module>../InputAutomationJavaLibraryCoffeeScriptM</module>
+
+        <module>../InputAutomationJavaApplicationCoffeeScriptM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryCoffeeScriptM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryCoffeeScriptM</module>
+    </modules>
+
+</project>
+

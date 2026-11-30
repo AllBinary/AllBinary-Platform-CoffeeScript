@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.midlet
+# jclass DemoGameMidletEventHandler extends BasicEventHandler
+DemoGameMidletEventHandler__sinit = 0
+DemoGameMidletEventHandler__sv_gameKeyEventHandler = 0
+DemoGameMidletEventHandler__sget_gameKeyEventHandler = ->
+    DemoGameMidletEventHandler__clinit()
+    return DemoGameMidletEventHandler__sv_gameKeyEventHandler
+    0
+DemoGameMidletEventHandler__sset_gameKeyEventHandler = (v) ->
+    DemoGameMidletEventHandler__clinit()
+    DemoGameMidletEventHandler__sv_gameKeyEventHandler = v
+    return v
+    0
+DemoGameMidletEventHandler__clinit = ->
+    if (DemoGameMidletEventHandler__sinit != 0) then return 0
+    DemoGameMidletEventHandler__sinit = 1
+    BasicEventHandler__clinit()
+    DemoGameMidletEventHandler__sv_gameKeyEventHandler = DemoGameMidletEventHandler__new_0()
+    return 0
+    0
+DemoGameMidletEventHandler__initFields = (this_v) ->
+    return 0
+    0
+DemoGameMidletEventHandler__init_0 = (this_v) ->
+    BasicEventHandler__init_0(this_v)
+    if (jexc != 0) then return 0
+    DemoGameMidletEventHandler__initFields(this_v)
+    return 0
+    0
+DemoGameMidletEventHandler__new_0 = ->
+    DemoGameMidletEventHandler__clinit()
+    this_v = jnew(jcid_DemoGameMidletEventHandler, jsize_DemoGameMidletEventHandler)
+    DemoGameMidletEventHandler__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+DemoGameMidletEventHandler__s_getInstance_0 = ->
+    DemoGameMidletEventHandler__clinit()
+    return DemoGameMidletEventHandler__sget_gameKeyEventHandler()
+    return 0
+    0
+DemoGameMidletEventHandler__m_process_2__pOO = (this_v, p_eventObject, p_eventListenerInterface) ->
+    l_eventObject = p_eventObject
+    l_eventListenerInterface = p_eventListenerInterface
+    l_demoGameMidletEventListener = l_eventListenerInterface
+    jm_onDemoGameMidletEvent_1__hO(l_demoGameMidletEventListener, l_eventObject)
+    if (jexc != 0) then return 0
+    return 0
+    0
+

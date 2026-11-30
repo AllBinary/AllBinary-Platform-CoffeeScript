@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMCoffeeScript</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMCoffeeScript</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryCoffeeScriptM</module>
+
+        <module>../../../physics/MovementJavaLibraryCoffeeScriptM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryCoffeeScriptM</module>
+        <module>../../games/PickupGameJavaLibraryCoffeeScriptM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryCoffeeScriptM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryCoffeeScriptM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryCoffeeScriptM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryCoffeeScriptM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryCoffeeScriptM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryCoffeeScriptM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryCoffeeScriptM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryCoffeeScriptM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryCoffeeScriptM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryCoffeeScriptM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryCoffeeScriptM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryCoffeeScriptM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryCoffeeScriptM</module>
+        <module>../../games/CollisionLibraryCoffeeScriptM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/PickupLayerJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/DamageGameJavaLibraryCoffeeScriptM</module>
+        <module>../../games/DropJavaLibraryCoffeeScriptM</module>
+        <module>../../games/WeaponLayerJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/CombatGameJavaLibraryCoffeeScriptM</module>
+        <module>../../games/LifeJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryCoffeeScriptM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryCoffeeScriptM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryCoffeeScriptM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryCoffeeScriptM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryCoffeeScriptM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryCoffeeScriptM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryCoffeeScriptM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackCoffeeScriptP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workcoffeescript/j2me/games/strategy/rts/RTSGameJavaLibraryCoffeeScriptP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryCoffeeScriptP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryCoffeeScriptM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryCoffeeScriptM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryCoffeeScriptM</module>
+
+        <module>../../input/TrackingEventJavaLibraryCoffeeScriptM</module>
+        <module>../../../game/behavior/BehaviorLibraryCoffeeScriptP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryCoffeeScriptP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryCoffeeScriptM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryCoffeeScriptM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryCoffeeScriptM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryCoffeeScriptM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

@@ -1,0 +1,68 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass ColorUtil extends Object
+ColorUtil__sinit = 0
+ColorUtil__sv_instance = 0
+ColorUtil__sget_instance = ->
+    ColorUtil__clinit()
+    return ColorUtil__sv_instance
+    0
+ColorUtil__sset_instance = (v) ->
+    ColorUtil__clinit()
+    ColorUtil__sv_instance = v
+    return v
+    0
+ColorUtil__clinit = ->
+    if (ColorUtil__sinit != 0) then return 0
+    ColorUtil__sinit = 1
+    Object__clinit()
+    ColorUtil__sv_instance = ColorUtil__new_0()
+    return 0
+    0
+ColorUtil__initFields = (this_v) ->
+    return 0
+    0
+ColorUtil__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    return ColorUtil__initFields(this_v)
+    0
+ColorUtil__new_0 = ->
+    ColorUtil__clinit()
+    this_v = jnew(jcid_ColorUtil, jsize_ColorUtil)
+    ColorUtil__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+ColorUtil__s_getInstance_0 = ->
+    ColorUtil__clinit()
+    return ColorUtil__sget_instance()
+    return 0
+    0
+ColorUtil__m_isGreyishOrWhiteLike_1__pO = (this_v, p_color) ->
+    l_color = p_color
+    if ((if (((if (((if (jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20) then 1 else 0) != 0) || ((if (jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20) then 1 else 0) != 0)) then 1 else 0) != 0) || ((if (jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20) then 1 else 0) != 0)) then 1 else 0) != 0) then return 0
+    return 1
+    return 0
+    0
+ColorUtil__m_isDark_1__pO = (this_v, p_color) ->
+    l_color = p_color
+    if ((if (((if (((if (jm_getRed_0(l_color) < 119) then 1 else 0) != 0) && ((if (jm_getRed_0(l_color) < 119) then 1 else 0) != 0)) then 1 else 0) != 0) && ((if (jm_getRed_0(l_color) < 119) then 1 else 0) != 0)) then 1 else 0) != 0) then return 1
+    return 0
+    return 0
+    0
+

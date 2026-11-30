@@ -1,0 +1,56 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.capital
+# jclass Capital extends Object
+# jfield Capital value
+Capital__sinit = 0
+Capital__clinit = ->
+    if (Capital__sinit != 0) then return 0
+    Capital__sinit = 1
+    Object__clinit()
+    return 0
+    0
+Capital__initFields = (this_v) ->
+    return 0
+    0
+Capital__init_0 = (this_v) ->
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    Capital__initFields(this_v)
+    return 0
+    0
+Capital__new_0 = ->
+    Capital__clinit()
+    this_v = jnew(jcid_Capital, jsize_Capital)
+    Capital__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+Capital__m_getTotalMoney_0 = (this_v) ->
+    return Capital__uget_value(this_v)
+    return 0
+    0
+Capital__m_removeMoney_1__pI = (this_v, p_points) ->
+    l_points = p_points
+    Capital__uset_value(this_v, ji((Capital__uget_value(this_v) - l_points)))
+    return 0
+    0
+Capital__m_addMoney_1__pI = (this_v, p_points) ->
+    l_points = p_points
+    Capital__uset_value(this_v, ji((Capital__uget_value(this_v) + l_points)))
+    return 0
+    0
+

@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.multiplayer.layer
+# jclass MultiplayerBehavior extends Object
+MultiplayerBehavior__sinit = 0
+MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = 0
+MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR = ->
+    MultiplayerBehavior__clinit()
+    return MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR
+    0
+MultiplayerBehavior__sset_NULL_MULTIPLAYER_BEHAVIOR = (v) ->
+    MultiplayerBehavior__clinit()
+    MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = v
+    return v
+    0
+MultiplayerBehavior__clinit = ->
+    if (MultiplayerBehavior__sinit != 0) then return 0
+    MultiplayerBehavior__sinit = 1
+    Object__clinit()
+    MultiplayerBehavior__sv_NULL_MULTIPLAYER_BEHAVIOR = MultiplayerBehavior__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    return 0
+    0
+MultiplayerBehavior__initFields = (this_v) ->
+    return 0
+    0
+MultiplayerBehavior__init_1 = (this_v, p_username) ->
+    l_username = p_username
+    Object__init_0(this_v)
+    if (jexc != 0) then return 0
+    MultiplayerBehavior__initFields(this_v)
+    return 0
+    0
+MultiplayerBehavior__new_1 = (p_username) ->
+    MultiplayerBehavior__clinit()
+    this_v = jnew(jcid_MultiplayerBehavior, jsize_MultiplayerBehavior)
+    MultiplayerBehavior__init_1(this_v, p_username)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+MultiplayerBehavior__m_startTick_0 = (this_v) ->
+    return 0
+    0
+MultiplayerBehavior__m_endTick_0 = (this_v) ->
+    return 0
+    0
+MultiplayerBehavior__m_getApproximateElapsed_0 = (this_v) ->
+    return 0
+    return 0
+    0
+

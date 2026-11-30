@@ -1,0 +1,58 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass SpinnerAI extends BasicAI
+# jfield SpinnerAI isEven direction
+SpinnerAI__sinit = 0
+SpinnerAI__clinit = ->
+    if (SpinnerAI__sinit != 0) then return 0
+    SpinnerAI__sinit = 1
+    BasicAI__clinit()
+    return 0
+    0
+SpinnerAI__initFields = (this_v) ->
+    return 0
+    0
+SpinnerAI__init_3 = (this_v, p_direction, p_ownerLayerInterface, p_gameInput) ->
+    l_direction = p_direction
+    l_ownerLayerInterface = p_ownerLayerInterface
+    l_gameInput = p_gameInput
+    BasicAI__init_2(this_v, l_ownerLayerInterface, l_gameInput)
+    if (jexc != 0) then return 0
+    SpinnerAI__initFields(this_v)
+    SpinnerAI__uset_direction(this_v, l_direction)
+    return 0
+    0
+SpinnerAI__new_3 = (p_direction, p_ownerLayerInterface, p_gameInput) ->
+    SpinnerAI__clinit()
+    this_v = jnew(jcid_SpinnerAI, jsize_SpinnerAI)
+    SpinnerAI__init_3(this_v, p_direction, p_ownerLayerInterface, p_gameInput)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+SpinnerAI__m_processAI_1__pO = (this_v, p_allBinaryLayerManager) ->
+    l_allBinaryLayerManager = p_allBinaryLayerManager
+    if (SpinnerAI__uget_isEven(this_v) != 0)
+        BasicAI__m_processKeyAI_1__hI(this_v, jr_aget(SpinnerAI__uget_direction(this_v), 0))
+        if (jexc != 0) then return 0
+        SpinnerAI__uset_isEven(this_v, 0)
+    else
+        BasicAI__m_processKeyAI_1__hI(this_v, Canvas__sget_KEY_NUM1())
+        if (jexc != 0) then return 0
+        SpinnerAI__uset_isEven(this_v, 1)
+    return 0
+    0
+

@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.event
+# jclass AllBinaryEventCircularPool extends BaseCircularPool
+AllBinaryEventCircularPool__sinit = 0
+AllBinaryEventCircularPool__clinit = ->
+    if (AllBinaryEventCircularPool__sinit != 0) then return 0
+    AllBinaryEventCircularPool__sinit = 1
+    BaseCircularPool__clinit()
+    return 0
+    0
+AllBinaryEventCircularPool__initFields = (this_v) ->
+    return 0
+    0
+AllBinaryEventCircularPool__init_1 = (this_v, p_max) ->
+    l_max = p_max
+    BaseCircularPool__init_0(this_v)
+    if (jexc != 0) then return 0
+    AllBinaryEventCircularPool__initFields(this_v)
+    AllBinaryEventCircularPool__uset_OBJECT_ARRAY(this_v, jr_newArray(l_max))
+    if (jexc != 0) then return 0
+    AllBinaryEventCircularPool__uset_circularIndexUtil(this_v, CircularIndexUtil__s_createInstance_1__hI(l_max))
+    if (jexc != 0) then return 0
+    return 0
+    0
+AllBinaryEventCircularPool__new_1 = (p_max) ->
+    AllBinaryEventCircularPool__clinit()
+    this_v = jnew(jcid_AllBinaryEventCircularPool, jsize_AllBinaryEventCircularPool)
+    AllBinaryEventCircularPool__init_1(this_v, p_max)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO = (this_v, p_allBinaryEventObjectFactoryInterface) ->
+    l_allBinaryEventObjectFactoryInterface = p_allBinaryEventObjectFactoryInterface
+    jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this_v), 0)
+    if (jexc != 0) then return 0
+    l_size = jm_getSize_0(AllBinaryEventCircularPool__uget_circularIndexUtil(this_v))
+    if (jexc != 0) then return 0
+    l_index = 0
+    jfirst_N66453 = 1
+    loop
+        if (!(jfirst_N66453 != 0)) then l_index = ji((l_index + 1))
+        jfirst_N66453 = 0
+        if (!((if (l_index < l_size) then 1 else 0) != 0)) then break
+        jr_aset(AllBinaryEventCircularPool__uget_OBJECT_ARRAY(this_v), l_index, jm_getInstance_0(l_allBinaryEventObjectFactoryInterface))
+        if (jexc != 0) then break
+    if (jexc != 0) then return 0
+    return 0
+    0
+

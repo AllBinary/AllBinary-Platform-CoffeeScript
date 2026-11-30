@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture.observer
+# jclass BasicMotionGesturesHandler extends BasicEventHandler
+BasicMotionGesturesHandler__sinit = 0
+BasicMotionGesturesHandler__sv_SINGLETON = 0
+BasicMotionGesturesHandler__sget_SINGLETON = ->
+    BasicMotionGesturesHandler__clinit()
+    return BasicMotionGesturesHandler__sv_SINGLETON
+    0
+BasicMotionGesturesHandler__sset_SINGLETON = (v) ->
+    BasicMotionGesturesHandler__clinit()
+    BasicMotionGesturesHandler__sv_SINGLETON = v
+    return v
+    0
+BasicMotionGesturesHandler__clinit = ->
+    if (BasicMotionGesturesHandler__sinit != 0) then return 0
+    BasicMotionGesturesHandler__sinit = 1
+    BasicEventHandler__clinit()
+    BasicMotionGesturesHandler__sv_SINGLETON = BasicMotionGesturesHandler__new_0()
+    return 0
+    0
+BasicMotionGesturesHandler__initFields = (this_v) ->
+    return 0
+    0
+BasicMotionGesturesHandler__s_getInstance_0 = ->
+    BasicMotionGesturesHandler__clinit()
+    return BasicMotionGesturesHandler__sget_SINGLETON()
+    return 0
+    0
+BasicMotionGesturesHandler__init_0 = (this_v) ->
+    BasicEventHandler__init_0(this_v)
+    if (jexc != 0) then return 0
+    BasicMotionGesturesHandler__initFields(this_v)
+    return 0
+    0
+BasicMotionGesturesHandler__new_0 = ->
+    BasicMotionGesturesHandler__clinit()
+    this_v = jnew(jcid_BasicMotionGesturesHandler, jsize_BasicMotionGesturesHandler)
+    BasicMotionGesturesHandler__init_0(this_v)
+    if (jexc != 0) then return 0
+    return this_v
+    0
+BasicMotionGesturesHandler__m_process_2__pOO = (this_v, p_eventObject, p_eventListenerInterface) ->
+    l_eventObject = p_eventObject
+    l_eventListenerInterface = p_eventListenerInterface
+    l_baseMotionGestureEventListener = l_eventListenerInterface
+    jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
+    if (jexc != 0) then return 0
+    return 0
+    0
+
