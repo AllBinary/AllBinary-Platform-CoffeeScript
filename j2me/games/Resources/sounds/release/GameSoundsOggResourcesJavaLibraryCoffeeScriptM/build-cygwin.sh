@@ -10,7 +10,9 @@
 # function only when it is called and takes any number of arguments), then planned_language_build/coffeescript/
 # coffeecheck.mjs (node with the CoffeeScript 2 compiler) compiles every file of this project on its own and the whole
 # program (a syntax error stops it before anything runs) and runs it: the runtime setup and every static initializer,
-# then "CoffeeScript program initialized". A JavaScript exception fails the module.
+# then "CoffeeScript program initialized". A JavaScript exception fails the module, except a pending exception a static
+# initializer leaves: it is reported ("... left exception C (reset)") and reset, and the run ends with the count line
+# "CoffeeScript static initializers run: N (K left an exception)" (Tier 3, as Berry/Gravity/MoonScript).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: node.exe; flags: the run's timeout in seconds
@@ -124,11 +126,19 @@ findings="$(echo "$generated" | grep -c -E '^CoffeeScript (missing class|unresol
 errors=$((errors + findings))
 # The compile and run (stdin closed): every file of this project on its own and the whole program are compiled (exit 3 on
 # a syntax error before anything runs), then the program runs: the runtime setup, the String literals and every static
-# initializer (an exception exits 1, a timeout 2)
-output="$(timeout $((run_seconds + 120)) "$compiler" "$runner" jprogram.coffee "$run_seconds" "$(cygpath -m "$own")" < /dev/null 2>&1)"
+# initializer (an exception exits 1, a timeout 2). The outer limit adds 900 s for the compile (Tier 3: the program is compiled
+# in parts by jcompile.mjs, the biggest root programs take about a minute)
+output="$(timeout $((run_seconds + 900)) "$compiler" "$runner" jprogram.coffee "$run_seconds" "$(cygpath -m "$own")" < /dev/null 2>&1)"
 status=$?
-echo "$output" | head -60
+# Tier 3: the first 60 other lines, then every static initializer reset line and the count line, so all reach the Maven log
+echo "$output" | grep -v -E '^CoffeeScript static initializer(s run:| .* left exception )' | head -60
+echo "$output" | grep -E '^CoffeeScript static initializer(s run:| .* left exception )'
 if [ "$status" != "0" ] || ! echo "$output" | grep -q "^CoffeeScript program initialized"; then
+    errors=$((errors + 1))
+fi
+# A static initializer that left an exception is reported and reset, it does not fail the module; the count line is required
+if [ "$status" = "0" ] && ! echo "$output" | grep -q -E '^CoffeeScript static initializers run: [0-9]+ \([0-9]+ left an exception\)'; then
+    echo "CoffeeScript check failed: no \"CoffeeScript static initializers run\" count line" >&2
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then
