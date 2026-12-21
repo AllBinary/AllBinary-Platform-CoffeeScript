@@ -92,7 +92,7 @@
         </dependency>
         -->
 
-        <!-- CoffeeScript: AndroidUtil of J2MEForJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: AndroidUtil of J2MEForJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEForJ2MEJavaLibraryCoffeeScript</artifactId>
@@ -101,7 +101,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: Features of GameConfigurationJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: Features of GameConfigurationJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJavaLibraryCoffeeScript</artifactId>
@@ -110,7 +110,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: HardwareFactory of NoHardwareJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: HardwareFactory of NoHardwareJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoHardwareJavaLibraryCoffeeScript</artifactId>
@@ -119,7 +119,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: LogFormatUtil of LogJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: LogFormatUtil of LogJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryCoffeeScript</artifactId>
@@ -128,7 +128,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: Memory of ApplicationStatisticsJ2MELibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: Memory of ApplicationStatisticsJ2MELibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ApplicationStatisticsJ2MELibraryCoffeeScript</artifactId>
@@ -137,7 +137,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>OpenGLNoneOtherJavaLibraryCoffeeScript</artifactId>
@@ -146,7 +146,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: OperatingSystemFactory of NoSystemJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: OperatingSystemFactory of NoSystemJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSystemJavaLibraryCoffeeScript</artifactId>
@@ -155,7 +155,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: ThreadObjectUtil of ThreadJ2MELibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: ThreadObjectUtil of ThreadJ2MELibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ThreadJ2MELibraryCoffeeScript</artifactId>
@@ -164,7 +164,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: ABCustomGaugeItem of NullCustomUIPreJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: ABCustomGaugeItem of NullCustomUIPreJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NullCustomUIPreJavaLibraryCoffeeScript</artifactId>
@@ -173,7 +173,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: ImageCache of ImageCacheJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: ImageCache of ImageCacheJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>ImageCacheJ2MEJavaLibraryCoffeeScript</artifactId>
@@ -182,7 +182,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>GameConfigurationJ2MEJavaLibraryCoffeeScript</artifactId>
@@ -191,7 +191,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: MIDPUtil of J2MEOnlyJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: MIDPUtil of J2MEOnlyJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>J2MEOnlyJavaLibraryCoffeeScript</artifactId>
@@ -200,7 +200,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: MultiPlayerGameFeatureFactory of TempJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: MultiPlayerGameFeatureFactory of TempJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TempJavaLibraryCoffeeScript</artifactId>
@@ -209,7 +209,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: TouchJ2ME of TouchJ2MENoneJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: TouchJ2ME of TouchJ2MENoneJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>TouchJ2MENoneJavaLibraryCoffeeScript</artifactId>
@@ -218,7 +218,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: GDResources of GameResourceNoneJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: GDResources of GameResourceNoneJavaLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary.game</groupId>
             <artifactId>GameResourceNoneJavaLibraryCoffeeScript</artifactId>
@@ -227,7 +227,7 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
-        <!-- CoffeeScript: ResourceUtil of PCResourceLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the CoffeeScript check of a module requires every file of its dependencies) -->
+        <!-- F*: ResourceUtil of PCResourceLibraryCoffeeScript is used by a dependency (an optional dependency of a dependency is not transitive, and the F* check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>PCResourceLibraryCoffeeScript</artifactId>

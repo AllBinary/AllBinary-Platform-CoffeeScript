@@ -63,7 +63,7 @@
         <module>../../../../workcoffeescript/j2me/media/graphics/FormJSEJavaLibraryCoffeeScriptM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryCoffeeScriptM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryCoffeeScriptM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryCoffeeScriptM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryCoffeeScriptM</module>-->
 
