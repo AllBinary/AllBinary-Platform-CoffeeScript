@@ -6,3 +6,9 @@ conversion tools used to generate target-language code.
 
 Main project: https://github.com/AllBinary/AllBinary-Platform
 License: [LICENSE.txt](LICENSE.txt).
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/JeremyAshkenas_CoffeeScript.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/JeremyAshkenas_CoffeeScript.png" width="400" alt="Jeremy Ashkenas — CoffeeScript"></a>
+<!-- /polyglot-cards -->
